@@ -1,0 +1,60 @@
+# 图片文件
+vis/
+vis1/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+ECHO 处于打开状态。
+# 模型权重文件
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.h5
+*.keras
+*.joblib
+*.pickle
+*.pkl
+*.model
+ECHO 处于打开状态。
+# 虚拟环境
+sgg_env/
+venv/
+env/
+.venv/
+ECHO 处于打开状态。
+# 训练输出
+tiny_finetune_output/
+output/
+logs/
+checkpoint/
+ECHO 处于打开状态。
+# 子模块/第三方模型
+experiment/Hunyuan3D-2mini/
+experiment/decision-transformer/
+ECHO 处于打开状态。
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+ECHO 处于打开状态。
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+ECHO 处于打开状态。
+# 数据文件
+data/
+*.csv
+*.npy
+*.npz
+*.jsonl
+ECHO 处于打开状态。
+# 压缩包
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
