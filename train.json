@@ -1,0 +1,6876 @@
+[
+  {
+    "id": "cataract_image_1.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_10.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_10.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_100.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_100.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_101.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_101.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_102.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_102.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_103.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_103.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_104.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_104.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_105.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_105.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_106.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_106.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_107.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_107.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_108.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_108.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_109.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_109.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_11.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_11.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_110.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_110.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_111.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_111.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_112.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_112.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_113.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_113.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_114.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_114.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_115.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_115.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_116.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_116.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_117.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_117.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_118.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_118.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_119.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_119.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_12.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_12.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_120.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_120.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_121.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_121.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_122.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_122.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_123.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_123.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_124.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_124.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_125.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_125.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_126.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_126.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_127.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_127.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_128.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_128.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_129.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_129.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_13.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_13.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_130.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_130.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_131.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_131.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_132.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_132.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_133.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_133.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_134.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_134.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_135.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_135.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_136.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_136.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_137.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_137.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_138.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_138.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_139.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_139.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_14.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_14.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_140.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_140.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_141.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_141.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_142.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_142.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_143.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_143.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_144.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_144.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_145.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_145.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_146.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_146.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_147.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_147.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_148.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_148.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_149.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_149.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_15.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_15.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_150.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_150.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_151.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_151.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_152.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_152.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_153.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_153.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_154.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_154.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_155.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_155.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_156.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_156.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_157.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_157.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_158.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_158.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_159.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_159.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_16.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_16.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_160.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_160.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_161.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_161.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_162.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_162.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_163.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_163.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_164.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_164.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_165.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_165.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_166.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_166.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_167.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_167.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_168.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_168.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_169.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_169.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_17.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_17.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_170.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_170.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_171.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_171.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_172.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_172.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_173.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_173.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_174.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_174.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_175.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_175.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_176.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_176.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_177.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_177.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_178.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_178.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_179.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_179.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_18.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_18.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_180.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_180.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_181.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_181.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_182.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_182.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_183.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_183.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_184.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_184.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_185.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_185.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_186.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_186.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_187.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_187.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_188.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_188.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_189.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_189.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_190.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_190.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_191.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_191.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_192.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_192.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_193.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_193.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_194.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_194.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_195.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_195.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_196.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_196.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_197.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_197.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_198.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_198.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_199.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_199.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_2.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_20.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_20.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_200.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_200.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_201.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_201.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_202.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_202.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_203.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_203.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_204.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_204.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_205.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_205.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_206.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_206.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_207.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_207.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_208.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_208.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_209.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_209.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_21.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_21.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_210.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_210.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_211.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_211.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_212.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_212.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_213.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_213.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_214.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_214.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_215.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_215.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_216.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_216.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_217.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_217.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_218.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_218.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_219.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_219.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_22.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_22.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_220.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_220.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_221.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_221.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_222.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_222.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_223.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_223.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_224.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_224.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_225.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_225.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_226.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_226.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_227.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_227.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_228.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_228.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_229.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_229.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_23.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_23.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_230.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_230.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_231.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_231.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_232.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_232.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_233.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_233.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_234.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_234.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_235.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_235.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_236.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_236.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_237.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_237.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_238.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_238.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_239.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_239.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_24.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_24.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_240.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_240.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_241.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_241.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_242.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_242.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_243.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_243.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_244.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_244.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_245.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_245.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_246.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_246.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_247.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_247.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_25.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_25.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_26.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_26.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_27.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_27.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_28.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_28.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_29.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_29.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_3.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_30.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_30.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_31.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_31.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_32.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_32.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_33.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_33.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_34.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_34.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_35.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_35.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_36.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_36.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_37.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_37.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_38.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_38.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_39.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_39.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_4.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_40.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_40.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_41.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_41.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_42.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_42.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_43.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_43.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_44.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_44.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_45.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_45.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_47.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_47.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_48.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_48.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_49.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_49.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_5.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_5.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_50.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_50.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_51.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_51.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_52.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_52.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_53.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_53.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_54.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_54.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_55.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_55.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_56.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_56.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_57.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_57.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_58.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_58.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_59.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_59.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_6.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_60.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_60.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_61.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_61.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_62.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_62.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_63.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_63.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_64.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_64.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_65.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_65.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_66.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_66.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_67.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_67.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_68.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_68.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_69.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_69.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_7.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_70.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_70.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_71.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_71.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_72.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_72.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_73.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_73.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_74.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_74.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_75.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_75.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_76.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_76.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_77.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_77.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_78.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_78.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_79.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_79.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_8.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_8.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_80.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_80.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_81.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_81.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_82.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_82.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_83.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_83.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_84.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_84.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_85.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_85.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_86.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_86.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_87.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_87.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_88.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_88.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_89.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_89.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_9.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_9.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_90.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_90.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_91.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_91.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_92.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_92.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_93.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_93.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_94.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_94.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_95.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_95.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_96.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_96.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_97.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_97.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_98.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_98.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_99.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\cataract_image_99.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_0.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_0.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_1.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_10.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_10.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_100.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_100.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_101.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_101.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_102.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_102.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_103.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_103.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_104.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_104.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_105.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_105.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_106.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_106.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_107.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_107.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_108.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_108.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_109.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_109.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_11.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_11.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_110.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_110.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_111.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_111.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_112.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_112.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_113.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_113.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_114.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_114.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_115.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_115.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_116.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_116.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_117.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_117.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_118.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_118.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_119.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_119.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_12.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_12.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_120.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_120.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_121.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_121.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_122.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_122.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_123.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_123.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_124.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_124.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_125.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_125.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_126.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_126.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_127.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_127.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_128.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_128.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_129.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_129.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_13.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_13.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_130.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_130.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_131.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_131.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_132.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_132.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_133.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_133.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_134.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_134.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_135.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_135.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_136.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_136.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_137.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_137.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_138.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_138.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_139.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_139.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_14.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_14.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_140.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_140.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_141.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_141.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_142.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_142.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_143.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_143.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_144.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_144.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_145.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_145.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_146.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_146.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_147.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_147.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_148.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_148.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_149.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_149.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_15.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_15.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_150.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_150.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_151.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_151.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_152.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_152.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_153.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_153.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_154.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_154.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_155.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_155.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_156.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_156.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_157.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_157.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_158.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_158.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_159.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_159.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_16.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_16.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_160.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_160.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_161.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_161.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_162.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_162.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_163.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_163.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_164.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_164.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_165.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_165.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_166.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_166.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_167.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_167.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_168.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_168.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_169.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_169.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_17.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_17.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_170.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_170.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_171.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_171.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_172.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_172.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_173.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_173.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_174.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_174.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_175.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_175.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_176.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_176.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_177.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_177.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_178.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_178.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_179.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_179.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_18.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_18.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_180.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_180.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_181.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_181.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_182.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_182.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_183.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_183.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_184.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_184.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_185.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_185.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_186.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_186.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_187.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_187.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_188.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_188.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_189.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_189.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_19.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_19.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_190.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_190.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_191.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_191.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_192.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_192.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_193.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_193.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_194.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_194.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_195.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_195.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_196.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_196.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_197.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_197.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_198.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_198.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_199.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_199.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_2.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_20.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_20.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_200.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_200.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_201.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_201.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_202.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_202.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_203.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_203.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_204.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_204.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_205.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_205.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_206.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_206.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_207.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_207.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_208.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_208.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_209.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_209.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_21.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_21.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_210.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_210.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_211.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_211.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_212.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_212.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_213.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_213.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_214.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_214.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_215.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_215.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_216.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_216.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_217.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_217.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_218.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_218.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_219.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_219.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_22.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_22.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_220.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_220.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_221.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_221.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_222.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_222.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_223.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_223.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_224.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_224.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_225.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_225.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_226.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_226.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_227.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_227.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_228.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_228.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_229.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_229.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_23.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_23.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_230.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_230.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_231.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_231.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_232.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_232.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_233.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_233.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_234.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_234.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_235.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_235.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_236.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_236.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_237.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_237.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_238.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_238.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_239.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_239.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_24.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_24.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_240.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_240.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_241.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_241.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_242.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_242.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_243.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_243.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_244.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_244.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_245.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_245.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_25.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_25.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_26.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_26.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_27.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_27.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_28.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_28.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_29.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_29.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_3.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_30.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_30.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_31.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_31.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_32.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_32.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_33.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_33.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_34.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_34.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_35.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_35.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_36.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_36.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_37.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_37.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_38.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_38.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_39.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_39.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_4.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_40.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_40.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_41.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_41.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_42.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_42.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_43.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_43.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_44.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_44.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_45.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_45.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_46.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_46.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_47.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_47.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_48.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_48.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_49.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_49.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_5.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_5.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_50.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_50.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_51.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_51.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_52.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_52.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_53.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_53.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_54.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_54.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_55.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_55.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_56.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_56.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_57.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_57.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_58.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_58.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_59.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_59.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_6.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_60.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_60.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_61.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_61.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_62.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_62.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_63.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_63.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_64.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_64.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_65.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_65.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_66.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_66.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_67.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_67.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_68.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_68.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_69.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_69.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_7.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_70.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_70.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_71.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_71.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_72.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_72.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_73.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_73.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_74.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_74.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_75.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_75.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_76.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_76.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_77.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_77.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_78.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_78.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_79.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_79.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_8.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_8.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_80.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_80.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_81.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_81.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_82.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_82.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_83.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_83.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_84.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_84.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_85.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_85.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_86.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_86.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_87.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_87.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_88.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_88.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_89.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_89.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_9.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_9.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_90.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_90.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_91.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_91.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_92.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_92.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_93.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_93.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_94.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_94.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_95.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_95.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_96.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_96.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_97.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_97.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_98.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_98.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_99.png",
+    "image": "E:\\PythonProject9\\preprocessed_images\\normal_image_99.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  }
+]

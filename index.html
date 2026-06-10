@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能医疗诊断系统</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 背景装饰元素 -->
+    <div class="decoration decoration-1"></div>
+    <div class="decoration decoration-2"></div>
+    <div class="decoration decoration-3"></div>
+    
+    <div class="container">
+        <div class="sidebar">
+            <h3><i class="fas fa-sliders-h"></i> 模型参数</h3>
+            <div class="param-item">
+                <label><i class="fas fa-brain"></i> 敏感度:</label>
+                <span id="sensitivity-display">50%</span>
+            </div>
+            <div class="param-item">
+                <label><i class="fas fa-chart-line"></i> 置信度阈值:</label>
+                <span id="confidence-display">70%</span>
+            </div>
+            <div class="param-item">
+                <label><i class="fas fa-search"></i> 细节级别:</label>
+                <span id="detail-display">50%</span>
+            </div>
+            
+            <!-- 健康小贴士 -->
+            <div class="health-tips">
+                <h3><i class="fas fa-heartbeat"></i> 健康小贴士</h3>
+                <div class="tip-item">
+                    <i class="fas fa-eye"></i>
+                    <span>定期眼科检查有助于早期发现眼部问题</span>
+                </div>
+                <div class="tip-item">
+                    <i class="fas fa-utensils"></i>
+                    <span>富含维生素A和C的食物有益于眼睛健康</span>
+                </div>
+                <div class="tip-item">
+                    <i class="fas fa-sun"></i>
+                    <span>户外活动时佩戴防紫外线太阳镜</span>
+                </div>
+                <div class="tip-item">
+                    <i class="fas fa-desktop"></i>
+                    <span>每20分钟看屏幕后，远眺20秒</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="main-content">
+            <div class="model-answer-container">
+                <div class="model-answer" id="modelAnswer">
+                    <h2><i class="fas fa-robot"></i> 模型分析结果</h2>
+                    <div class="status-indicator">
+                        <div class="indicator-dot"></div>
+                        <span>模型已就绪，等待输入...</span>
+                    </div>
+                    <div id="modelResult" class="model-result">
+                        <!-- 模型回答将显示在这里 -->
+                    </div>
+                </div>
+            </div>
+            <div class="input-container">
+                <header class="header">
+                    <!-- 标题已删除 -->
+                </header>
+                <main class="main">
+                    <div class="upload-section">
+                        <div class="file-container">
+                            <input type="file" accept="image/*" id="imageInput" />
+                            <span id="fileName"><i class="fas fa-cloud-upload-alt"></i> 选择医疗影像文件</span>
+                        </div>
+                        <button id="submitButton"><i class="fas fa-paper-plane"></i> 提交分析</button>
+                    </div>
+                    <div class="preview-section">
+                        <img id="previewImage" src="" alt="图片预览" style="display: none;" />
+                    </div>
+                    <div class="input-section">
+                        <textarea id="userInput" placeholder="请输入您的症状描述或医疗问题..." rows="4" cols="50"></textarea>
+                    </div>
+                </main>
+            </div>
+        </div>
+        
+        <!-- 右侧面板：仅保留相关资源 -->
+       <div class="right-panel">
+    <!-- 使用指南卡片 -->
+    <div class="panel-card">
+        <h3><i class="fas fa-info-circle"></i> 使用指南</h3>
+        <div class="resource-item">
+            <i class="fas fa-upload"></i>
+            <span>1. 上传眼底照片（支持 JPG/PNG）</span>
+        </div>
+        <div class="resource-item">
+            <i class="fas fa-pen"></i>
+            <span>2. 输入症状描述或问题（可选）</span>
+        </div>
+        <div class="resource-item">
+            <i class="fas fa-paper-plane"></i>
+            <span>3. 点击“提交分析”获取结果</span>
+        </div>
+        <div class="resource-item">
+            <i class="fas fa-clock"></i>
+            <span>处理时间时间较长，请耐心等待</span>
+        </div>
+        <div class="resource-item">
+            <i class="fas fa-eye"></i>
+            <span>结果仅供参考，请遵医嘱</span>
+        </div>
+    </div>
+
+    <!-- 常见问题卡片 -->
+    <div class="panel-card">
+        <h3><i class="fas fa-question-circle"></i> 常见问题</h3>
+        <div class="resource-item" onclick="showFaq(1)">
+            <i class="fas fa-chevron-right"></i>
+            <span>白内障有哪些早期症状？</span>
+        </div>
+        <div class="resource-item" onclick="showFaq(2)">
+            <i class="fas fa-chevron-right"></i>
+            <span>如何预防白内障？</span>
+        </div>
+        <div class="resource-item" onclick="showFaq(3)">
+            <i class="fas fa-chevron-right"></i>
+            <span>糖尿病与白内障的关系</span>
+        </div>
+        <div class="resource-item" onclick="showFaq(4)">
+            <i class="fas fa-chevron-right"></i>
+            <span>手术后需要注意什么？</span>
+        </div>
+        <div class="resource-item" onclick="showFaq(5)">
+            <i class="fas fa-chevron-right"></i>
+            <span>系统诊断准确吗？</span>
+        </div>
+    </div>
+</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

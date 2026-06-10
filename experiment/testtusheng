@@ -1,0 +1,13 @@
+from sgg_benchmark.modeling import build_model
+from sgg_benchmark.config import get_cfg
+import torch
+
+# 加载默认配置
+cfg = get_cfg()
+cfg.merge_from_file("configs/sgg.yaml")  # 如果这个文件不存在，先看 configs 目录有什么
+
+# 构建模型
+model = build_model(cfg)
+model.eval()
+
+print("SGG 模型加载成功")

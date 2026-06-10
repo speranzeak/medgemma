@@ -1,0 +1,27 @@
+import torch
+import clip
+from PIL import Image
+import requests
+from io import BytesIO
+
+# 1. 加载模型（这一步会同时得到 model 和 preprocess）
+device = "cuda" if torch.cuda.is_available() else "cpu"
+model, preprocess = clip.load("ViT-B/32", device=device)
+
+print(f"设备: {device}")
+
+# 2. 下载一张示例图片（用一张确定存在的图片）
+url = "http://images.cocodataset.org/val2017/000000039769.jpg"  # 一张猫的图片
+response = requests.get(url)
+image = preprocess(Image.open(BytesIO(response.content))).unsqueeze(0).to(device)
+
+# 3. 准备文本
+text = clip.tokenize(["a cat", "a dog", "a car"]).to(device)
+
+# 4. 计算相似度
+with torch.no_grad():
+    image_features = model.encode_image(image)
+    text_features = model.encode_text(text)
+    similarity = (image_features @ text_features.T).softmax(dim=-1)
+
+print("相似度:", similarity.cpu().numpy())

@@ -1,0 +1,24 @@
+from transformers import GPT2LMHeadModel, GPT2Config
+import torch
+
+# 配置一个小型 GPT2（参数量约 10M，和 Decision Transformer 同级别）
+config = GPT2Config(
+    n_embd=128,
+    n_layer=3,
+    n_head=4,
+    n_positions=128,
+)
+model = GPT2LMHeadModel(config)
+
+# 模拟决策输入：状态序列 -> 动作序列
+batch_size = 2
+seq_len = 10
+dummy_input = torch.randint(0, 1000, (batch_size, seq_len))
+
+# 前向传播（决策过程）
+output = model(dummy_input)
+action_logits = output.logits
+
+print(f"GPT-2 决策模型创建成功")
+print(f"参数量: {sum(p.numel() for p in model.parameters()):,}")
+print(f"动作预测 shape: {action_logits.shape}")

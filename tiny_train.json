@@ -1,0 +1,72 @@
+[
+  {
+    "id": "normal_image_0.png",
+    "image": "preprocessed_images\\normal_image_0.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<start_of_image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_1.png",
+    "image": "preprocessed_images\\normal_image_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<start_of_image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "normal_image_10.png",
+    "image": "preprocessed_images\\normal_image_10.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<start_of_image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "normal"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_1.png",
+    "image": "preprocessed_images\\cataract_image_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<start_of_image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  },
+  {
+    "id": "cataract_image_10.png",
+    "image": "preprocessed_images\\cataract_image_10.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<start_of_image>\n请判断这张眼底照片是否正常。"
+      },
+      {
+        "from": "gpt",
+        "value": "cataract"
+      }
+    ]
+  }
+]
